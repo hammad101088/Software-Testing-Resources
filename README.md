@@ -144,6 +144,7 @@
 
 - [Facebook Post - Projects](https://www.facebook.com/groups/ISTQBEgypt/permalink/10160521461268823)
 - [Selenium + Java Project](https://github.com/MahmoudElSharkawy/Automation-Practice)
+- [Agent QA - Natural-language web and mobile QA agent](https://github.com/vostride/agent-qa)
 
 ### Best Practices
 
